@@ -112,6 +112,7 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 <img width="455" height="433" alt="image" src="https://github.com/user-attachments/assets/24524bcb-59c4-4430-9e5a-97a0f2a69cd6" />
 
+
 <img width="403" height="199" alt="image" src="https://github.com/user-attachments/assets/72b81611-df93-4666-978c-e36478e02247" />
 
 
